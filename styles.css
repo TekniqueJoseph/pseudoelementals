@@ -5,3 +5,17 @@
 body{
     background-color: black;
 }
+button{
+    width:84px;
+    height: 24px;
+    background-color: blueviolet;
+    margin-left: 6px;
+    border-radius: 8px;
+    outline: none;
+    border: none;
+}
+button:hover{
+    background-color: greenyellow;
+    cursor: pointer;
+    color: red;
+}
