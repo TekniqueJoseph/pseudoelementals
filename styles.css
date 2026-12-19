@@ -5,6 +5,11 @@
 body{
     background-color: black;
 }
+p:first-child::first-letter{
+    font-size: 36px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: chocolate;
+}
 button{
     width:84px;
     height: 24px;
@@ -18,9 +23,4 @@ button:hover{
     background-color: greenyellow;
     cursor: pointer;
     color: red;
-}
-p.firstp::first-letter{
-    font-size: 36px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    color: chocolate;
 }
